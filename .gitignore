@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+.env
+.env.*
+.DS_Store
+.pytest_cache/
+graphify-out/
+# your real client data never goes in this repo
+clients/
+manifests/
+output/
+*.local.json

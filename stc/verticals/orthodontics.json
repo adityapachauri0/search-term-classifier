@@ -1,0 +1,21 @@
+{
+  "_doc": "review-pass config for ORTHODONTICS-ONLY clients (2026-09-30, orthodontics client). General-dentistry services are services-JSON niches set FALSE per client; synonyms below widen those keys. A term that also names an orthodontic service (offered_phrases) stays NEEDS REVIEW (-MIXED, service-never-irrelevant).",
+  "niche_synonyms": {
+    "_doc": "extra stems folded into a FALSE key's regex (unaccented)",
+    "general_dentistry": ["dentist", "dentistry", "dentiste", "dentista", "dental clinic", "dental office", "dental care", "dental center", "dental centre", "family dental", "dental hygienist", "check up", "checkup", "exam dental", "dental exam"],
+    "teeth_whitening": ["whiten", "whitening", "bleaching", "blanchiment"],
+    "dental_implants": ["implant", "implants"],
+    "dentures": ["denture", "dentures", "denturist", "denturologiste", "false teeth", "partial denture", "dentier"],
+    "veneers": ["veneer", "veneers", "snap on teeth"],
+    "teeth_cleaning": ["teeth cleaning", "tooth cleaning", "dental cleaning", "hygienist", "scaling"],
+    "fillings": ["filling", "fillings", "cavity", "cavities"],
+    "root_canal": ["root canal"],
+    "extractions": ["extraction", "extractions", "teeth pulled", "tooth pulled", "wisdom teeth", "wisdom tooth", "tooth removal", "teeth removal"],
+    "crowns": ["crown", "crowns"],
+    "cosmetic_dentistry": ["cosmetic dentist", "cosmetic dental", "dental bonding", "bonding"]
+  },
+  "offered_phrases": ["orthodont", "ortho", "brace", "invisalign", "aligner", "retainer", "overbite", "underbite", "crossbite", "open bite", "crooked", "crowded", "crowding", "gap", "straighten", "expander", "spacer", "lingual", "bracket", "clarity", "malocclusion", "bite correction"],
+  "not_offered_action": {
+    "_doc": "default (unlisted) = irrelevant (owner 2026-09-28 'bot should filter json false'); emergency + name guards still apply"
+  }
+}

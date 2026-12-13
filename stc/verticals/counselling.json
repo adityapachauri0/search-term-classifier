@@ -1,0 +1,917 @@
+{
+ "sweep_keywords": [
+  "counsellor",
+  "therapist",
+  "psychologist",
+  "psychotherapist",
+  "counselling"
+ ],
+ "sweep_exclude_types": [
+  "lodging",
+  "store",
+  "restaurant",
+  "school",
+  "primary_school",
+  "secondary_school",
+  "university",
+  "gym"
+ ],
+ "_about": "Therapy / counselling word pack (Dec 4 2026). core_terms = industry head words (always in-vertical). topics = concerns, methods and titles: a topic the client's services JSON mentions is offered vocabulary; one it does not mention is NOT offered -> IRRELEVANT (owner rule Dec 4 2026: not in the JSON = irrelevant). Names are never irrelevant (person_titles / name_context / credential_tokens).",
+ "core_terms": [
+  "therapy",
+  "therapies",
+  "therapist",
+  "therapists",
+  "therapeutic",
+  "counseling",
+  "counselling",
+  "counselor",
+  "counsellor",
+  "counselors",
+  "counsellors",
+  "psychotherapy",
+  "psychotherapist",
+  "psychotherapists",
+  "psychological",
+  "mental health",
+  "behavioral health",
+  "behavioural health",
+  "social worker",
+  "lcsw",
+  "lmft",
+  "lpc",
+  "talk therapy",
+  "theraphy",
+  "therapyst",
+  "therpist",
+  "terapist",
+  "theropy",
+  "tharpey",
+  "theray",
+  "thearpy",
+  "therapst",
+  "counsler",
+  "counciling",
+  "councelling",
+  "counsiling",
+  "conseling",
+  "lmsw",
+  "psychologist",
+  "psychologists",
+  "psychology",
+  "phsychologist",
+  "phsychologists",
+  "psycologist",
+  "psycologists",
+  "pyschologist",
+  "pyschologists",
+  "psychologyst",
+  "psychologysts"
+ ],
+ "fuzzy_core": [
+  "therapist",
+  "therapists",
+  "therapy",
+  "counseling",
+  "counselling",
+  "counselor",
+  "counsellor",
+  "psychotherapy",
+  "psychotherapist",
+  "psychologist"
+ ],
+ "person_titles": [
+  "psychologist",
+  "therapist",
+  "counselor",
+  "counsellor",
+  "psychotherapist",
+  "psychiatrist",
+  "psychoanalyst",
+  "lpc",
+  "lcsw",
+  "lmft",
+  "lamft",
+  "lmsw",
+  "mft",
+  "psyd",
+  "phd",
+  "md",
+  "pmhnp",
+  "np",
+  "msw",
+  "rsw",
+  "rp",
+  "rpsych"
+ ],
+ "credential_tokens": [
+  "lpc",
+  "lcsw",
+  "lmft",
+  "lamft",
+  "lmsw",
+  "mft",
+  "psyd",
+  "phd",
+  "pmhnp",
+  "msw",
+  "rsw",
+  "rpsych",
+  "lpcc",
+  "lcpc",
+  "aprn"
+ ],
+ "name_context": [
+  "psychiatry",
+  "psychiatric",
+  "psychological",
+  "wellness",
+  "behavioral",
+  "behavioural",
+  "llc",
+  "inc",
+  "pllc",
+  "pc",
+  "ltd",
+  "associates",
+  "collective",
+  "collaborative",
+  "institute",
+  "centre",
+  "center",
+  "centers",
+  "centres",
+  "clinic",
+  "group",
+  "healthcare",
+  "health"
+ ],
+ "name_stop": [
+  "a",
+  "accept",
+  "accepting",
+  "accepts",
+  "adolescent",
+  "adult",
+  "adults",
+  "affordable",
+  "age",
+  "aged",
+  "ages",
+  "alberta",
+  "an",
+  "and",
+  "anxiety",
+  "assessment",
+  "best",
+  "black",
+  "boy",
+  "boys",
+  "care",
+  "catholic",
+  "center",
+  "centre",
+  "certified",
+  "cheap",
+  "child",
+  "children",
+  "christian",
+  "clinical",
+  "community",
+  "county",
+  "couples",
+  "crisis",
+  "dad",
+  "dads",
+  "daughter",
+  "day",
+  "department",
+  "depression",
+  "doctor",
+  "doctors",
+  "elderly",
+  "emergency",
+  "emotional",
+  "evaluation",
+  "executives",
+  "facilities",
+  "facility",
+  "family",
+  "fathers",
+  "female",
+  "find",
+  "for",
+  "forensic",
+  "free",
+  "functional",
+  "general",
+  "georgia",
+  "geriatric",
+  "girl",
+  "girls",
+  "good",
+  "grief",
+  "guys",
+  "help",
+  "holistic",
+  "home",
+  "hospital",
+  "hospitals",
+  "husband",
+  "in",
+  "independent",
+  "inpatient",
+  "insurance",
+  "integrative",
+  "jewish",
+  "juvenile",
+  "kid",
+  "kids",
+  "lgbt",
+  "lgbtq",
+  "licenced",
+  "licensed",
+  "list",
+  "local",
+  "male",
+  "marriage",
+  "me",
+  "medicaid",
+  "medicare",
+  "men",
+  "mens",
+  "mental",
+  "military",
+  "millennials",
+  "mom",
+  "moms",
+  "mothers",
+  "muslim",
+  "my",
+  "naturopathic",
+  "near",
+  "nearby",
+  "need",
+  "new",
+  "nurse",
+  "nurses",
+  "of",
+  "office",
+  "offices",
+  "old",
+  "olds",
+  "online",
+  "ontario",
+  "or",
+  "outpatient",
+  "parent",
+  "parents",
+  "partner",
+  "partners",
+  "pediatric",
+  "people",
+  "person",
+  "practitioner",
+  "private",
+  "professionals",
+  "program",
+  "programs",
+  "public",
+  "residential",
+  "same",
+  "senior",
+  "seniors",
+  "service",
+  "services",
+  "siblings",
+  "somebody",
+  "someone",
+  "son",
+  "spiritual",
+  "spouse",
+  "state",
+  "stress",
+  "student",
+  "students",
+  "support",
+  "take",
+  "takes",
+  "teachers",
+  "teen",
+  "teenage",
+  "teens",
+  "telehealth",
+  "testing",
+  "that",
+  "the",
+  "top",
+  "trauma",
+  "urgent",
+  "veteran",
+  "veterans",
+  "virtual",
+  "vs",
+  "walk",
+  "wife",
+  "with",
+  "women",
+  "womens",
+  "year",
+  "years",
+  "your",
+  "youth",
+  "yr",
+  "yrs"
+ ],
+ "unlisted_topic_action": "irrelevant",
+ "unlisted_mixed_action": "irrelevant",
+ "topics": {
+  "ocd": [
+   "ocd",
+   "obsessive compulsive"
+  ],
+  "bipolar": [
+   "bipolar",
+   "manic depressi\\w+"
+  ],
+  "borderline_personality": [
+   "bpd",
+   "borderline personality",
+   "borderline"
+  ],
+  "personality_disorders": [
+   "npd",
+   "avpd",
+   "personality disorders?",
+   "narcissistic personality"
+  ],
+  "eating_disorders": [
+   "eating disorders?",
+   "anorexia",
+   "bulimia",
+   "binge eating",
+   "body dysmorphi\\w+"
+  ],
+  "addiction": [
+   "addictions?",
+   "substance (use|abuse)",
+   "alcohol\\w*",
+   "drug (rehab|counsel\\w+|treatment|abuse)",
+   "sobriety",
+   "rehab",
+   "detox",
+   "gambling"
+  ],
+  "anger_management": [
+   "anger management",
+   "anger issues",
+   "anger (therap\\w+|counsel\\w+|class\\w*)"
+  ],
+  "narcissistic_abuse": [
+   "narcissis\\w+",
+   "narc abuse"
+  ],
+  "inner_child": [
+   "inner child",
+   "reparenting"
+  ],
+  "dissociation": [
+   "dissociat\\w+",
+   "derealization",
+   "depersonalization",
+   "osdd"
+  ],
+  "infidelity": [
+   "infidelity",
+   "affairs?",
+   "betrayal",
+   "cheated on",
+   "adultery"
+  ],
+  "abandonment": [
+   "abandonment",
+   "attachment"
+  ],
+  "divorce": [
+   "divorce (recovery|healing|coach\\w*|support)",
+   "(healing|coping|recovering) (after|from|through|with) (a )?divorce",
+   "divorce support groups?"
+  ],
+  "adhd": [
+   "adhd",
+   "add coaching",
+   "attention deficit"
+  ],
+  "autism": [
+   "autism",
+   "autistic",
+   "asperger\\w*"
+  ],
+  "psychosis": [
+   "psychosis",
+   "schizo\\w+"
+  ],
+  "sex_therapy": [
+   "sex therap\\w+",
+   "sexual dysfunction",
+   "sex addiction",
+   "csat",
+   "intimacy disorder"
+  ],
+  "emdr": [
+   "emdr",
+   "edmr",
+   "emdr therapy",
+   "eye movement desensiti\\w+"
+  ],
+  "ifs": [
+   "ifs",
+   "internal family systems",
+   "parts work"
+  ],
+  "cbt": [
+   "cbt",
+   "cognitive behavio\\w+"
+  ],
+  "dbt": [
+   "dbt",
+   "dialectical"
+  ],
+  "gottman": [
+   "gottman"
+  ],
+  "somatic": [
+   "somatic\\w*"
+  ],
+  "brainspotting": [
+   "brainspotting"
+  ],
+  "hakomi": [
+   "hakomi"
+  ],
+  "aedp": [
+   "aedp"
+  ],
+  "lifespan_integration": [
+   "lifespan integration"
+  ],
+  "accelerated_resolution": [
+   "accelerated resolution",
+   "rapid resolution"
+  ],
+  "polyvagal": [
+   "polyvagal"
+  ],
+  "sensorimotor": [
+   "sensorimotor"
+  ],
+  "istdp": [
+   "istdp"
+  ],
+  "hypnotherapy": [
+   "hypno\\w+"
+  ],
+  "neurofeedback": [
+   "neurofeedback",
+   "biofeedback"
+  ],
+  "psychoanalysis": [
+   "psychoanaly\\w+"
+  ],
+  "psychodrama": [
+   "psychodrama"
+  ],
+  "prolonged_exposure": [
+   "prolonged exposure"
+  ],
+  "cognitive_processing": [
+   "cognitive processing",
+   "cpt therapy"
+  ],
+  "erp": [
+   "erp therapy",
+   "exposure and response"
+  ],
+  "rebt": [
+   "rebt"
+  ],
+  "nlp": [
+   "nlp"
+  ],
+  "tapping": [
+   "tapping",
+   "tft therapy",
+   "thought field"
+  ],
+  "reiki": [
+   "reiki",
+   "energy healing",
+   "theta ?healing",
+   "qhht",
+   "quantum healing"
+  ],
+  "equine": [
+   "equine",
+   "animal assisted"
+  ],
+  "art_therapy": [
+   "art therap\\w+",
+   "expressive arts?"
+  ],
+  "sandtray": [
+   "sand ?tray"
+  ],
+  "coaching": [
+   "life coach\\w*",
+   "relationship coach\\w*",
+   "trauma coach\\w*",
+   "divorce coach\\w*",
+   "breakup coach\\w*"
+  ],
+  "tms": [
+   "tms",
+   "transcranial"
+  ],
+  "psychedelic": [
+   "ketamine",
+   "mdma",
+   "psychedelic\\w*",
+   "psilocybin",
+   "iboga"
+  ],
+  "retreat": [
+   "retreats?"
+  ],
+  "intensive": [
+   "intensives?"
+  ],
+  "wilderness": [
+   "wilderness",
+   "boot ?camps?"
+  ],
+  "support_group": [
+   "support groups?"
+  ],
+  "psychiatry": [
+   "psychiatr\\w+",
+   "medications?",
+   "antidepressants?",
+   "prescri\\w+"
+  ],
+  "neuropsychology": [
+   "neuropsych\\w+"
+  ],
+  "assessment": [
+   "assessments?",
+   "psych(ological|oeducational)? (testing|evaluations?|eval)",
+   "evaluations?",
+   "testing"
+  ],
+  "inpatient": [
+   "inpatient",
+   "hospitals?",
+   "residential",
+   "php",
+   "iop",
+   "psych ward",
+   "mental institution\\w*",
+   "facilit(y|ies)"
+  ],
+  "crisis": [
+   "crisis",
+   "hot ?lines?",
+   "warm ?lines?"
+  ],
+  "depression": [
+   "depress\\w+",
+   "sadness"
+  ],
+  "anxiety": [
+   "anxi\\w+",
+   "panic\\w*"
+  ],
+  "trauma": [
+   "trauma\\w*",
+   "ptsd",
+   "c ?ptsd",
+   "cpstd",
+   "ctpsd"
+  ],
+  "grief": [
+   "grief",
+   "griev\\w+",
+   "bereave\\w+"
+  ],
+  "stress": [
+   "stress\\w*",
+   "burn ?out"
+  ],
+  "child_therapy": [
+   "child therap\\w+",
+   "child psycholog\\w+",
+   "child counsel\\w+",
+   "kids? (therap\\w+|counsel\\w+|psycholog\\w+)",
+   "childrens? (therap\\w+|counsel\\w+)",
+   "(therap\\w+|counsel\\w+|psycholog\\w+) for (kids|children)",
+   "play therap\\w+",
+   "pediatric"
+  ],
+  "life_coach": [
+   "life coach\\w*",
+   "life coaching"
+  ]
+ },
+ "practice_nouns": [
+  "psychology",
+  "counseling",
+  "counselling",
+  "psychotherapy",
+  "therapy",
+  "wellness",
+  "psychiatry",
+  "healthcare"
+ ],
+ "known_brands": [
+  {
+   "name": "Psychology Today (directory)",
+   "pattern": "\\bpsychology ?today\\b|\\bpsychologytoday\\b",
+   "disposition": "irrelevant"
+  },
+  {
+   "name": "BetterHelp",
+   "pattern": "\\bbetter ?help\\b",
+   "disposition": "irrelevant"
+  },
+  {
+   "name": "Talkspace",
+   "pattern": "\\btalk ?space\\b",
+   "disposition": "irrelevant"
+  },
+  {
+   "name": "7 Cups",
+   "pattern": "\\b7 ?cups\\b",
+   "disposition": "irrelevant"
+  },
+  {
+   "name": "Headspace",
+   "pattern": "\\bheadspace\\b",
+   "disposition": "irrelevant"
+  },
+  {
+   "name": "Cerebral",
+   "pattern": "\\bcerebral\\b",
+   "disposition": "irrelevant"
+  },
+  {
+   "name": "Rula",
+   "pattern": "\\brula\\b",
+   "disposition": "irrelevant"
+  },
+  {
+   "name": "SonderMind",
+   "pattern": "\\bsonder ?mind\\b",
+   "disposition": "irrelevant"
+  },
+  {
+   "name": "Zencare",
+   "pattern": "\\bzencare\\b",
+   "disposition": "irrelevant"
+  },
+  {
+   "name": "Open Path Collective",
+   "pattern": "\\bopen ?path\\b",
+   "disposition": "irrelevant"
+  },
+  {
+   "name": "Headway",
+   "pattern": "\\bheadway\\b",
+   "disposition": "irrelevant"
+  },
+  {
+   "name": "Alma",
+   "pattern": "\\balma (therapy|therapist|health)\\b",
+   "disposition": "irrelevant"
+  },
+  {
+   "name": "Brightside",
+   "pattern": "\\bbrightside (health|therapy)\\b",
+   "disposition": "irrelevant"
+  },
+  {
+   "name": "NOCD",
+   "pattern": "\\bnocd\\b",
+   "disposition": "irrelevant"
+  },
+  {
+   "name": "Spring Health",
+   "pattern": "\\bspring ?health\\b",
+   "disposition": "irrelevant"
+  },
+  {
+   "name": "Lyra",
+   "pattern": "\\blyra\\b",
+   "disposition": "irrelevant"
+  },
+  {
+   "name": "Regain",
+   "pattern": "\\bregain (counseling|therapy)\\b",
+   "disposition": "irrelevant"
+  }
+ ],
+ "address_in_area": "relevant",
+ "offvert": [
+  "explained",
+  "explanation",
+  "exercises?",
+  "techniques?",
+  "podcasts?",
+  "stories",
+  "worksheets?",
+  "workbooks?",
+  "scripts?",
+  "demonstration",
+  "full episodes?",
+  "in a nutshell",
+  "side effects",
+  "dangers of",
+  "benefits of",
+  "meaning",
+  "definition",
+  "stages",
+  "criteria",
+  "dsm ?5?",
+  "asmr",
+  "subliminal",
+  "self administered",
+  "self guided",
+  "on yourself",
+  "black screen",
+  "sound therapy",
+  "light therapy",
+  "quiz",
+  "reddit",
+  "youtube",
+  "ted talk",
+  "quotes",
+  "books?",
+  "affirmations",
+  "mantra",
+  "meditations?",
+  "guided imagery",
+  "stretches",
+  "signs (of|you|that|your)",
+  "symptoms",
+  "sintomas",
+  "red flags",
+  "vs",
+  "what to expect",
+  "gabor mat[eé]",
+  "peter levine",
+  "bessel van der kolk",
+  "van der kolk",
+  "esther perel",
+  "marsha linehan",
+  "john gottman",
+  "sue johnson",
+  "huberman",
+  "dr ramani",
+  "patrick teahan",
+  "crappy childhood fairy",
+  "brad yates",
+  "mel robbins",
+  "carl jung",
+  "carl rogers",
+  "david burns",
+  "david grand",
+  "janina fisher",
+  "pat ogden",
+  "arielle schwartz",
+  "nicole le ?pera",
+  "mariel buqu[eé]",
+  "joy degruy",
+  "orna guralnik",
+  "marisa peer",
+  "richard schwartz",
+  "tracey marks",
+  "emma mcadam",
+  "francine shapiro",
+  "terry real",
+  "martha beck",
+  "irene lyon",
+  "tim fletcher"
+ ],
+ "admin": [
+  "clinical trials?",
+  "jobs?",
+  "careers?",
+  "salary",
+  "salaries",
+  "internships?",
+  "practicum",
+  "degree",
+  "courses?",
+  "certification",
+  "training program",
+  "license lookup",
+  "ceu",
+  "supervision hours",
+  "login",
+  "patient portal",
+  "customer service",
+  "phone number"
+ ],
+ "portal": [
+  "psychology ?today",
+  "psychologytoday",
+  "better ?help",
+  "talk ?space",
+  "7 ?cups",
+  "headspace",
+  "cerebral",
+  "rula",
+  "sonder ?mind",
+  "zencare",
+  "open ?path",
+  "headway",
+  "nocd",
+  "spring ?health",
+  "lyra",
+  "iceeft",
+  "therapysites",
+  "wysa",
+  "woebot",
+  "calm app",
+  "regain",
+  "(?<!and )grow therapy"
+ ],
+ "url_tokens": [
+  "www",
+  "com",
+  "org",
+  "net",
+  "https?"
+ ],
+ "relevant_row_lists": {
+  "offvert": "IRRELEVANT",
+  "admin": "IRRELEVANT",
+  "portal": "IRRELEVANT"
+ },
+ "languages_latin": {
+  "spanish": [
+   "terapia\\w*",
+   "terapeutas?",
+   "terapista",
+   "psic[oó]log\\w*",
+   "sic[oó]log\\w*",
+   "psicoterap\\w+",
+   "ayuda",
+   "c[oó]mo",
+   "para",
+   "adolescentes?",
+   "parejas?",
+   "matrimoni\\w+",
+   "ansiedad",
+   "depresi[oó]n",
+   "consejer\\w+",
+   "ni[nñ]os",
+   "j[oó]venes",
+   "estr[eé]s",
+   "sanar",
+   "superar",
+   "cerca de mi",
+   "en espa[nñ]ol",
+   "salud mental",
+   "citas",
+   "gratis",
+   "que es",
+   "hijos?",
+   "hijas?",
+   "familiar"
+  ],
+  "french": [
+   "th[eé]rapeute",
+   "psychologue",
+   "th[eé]rapie de couple",
+   "sant[eé] mentale",
+   "pr[eè]s de moi",
+   "conseiller\\w*"
+  ],
+  "portuguese": [
+   "terapia de casal",
+   "psic[oó]logo perto",
+   "como ressignificar",
+   "sa[uú]de mental"
+  ]
+ },
+ "blocked_topics": {
+  "psychiatry": [
+   "psychiatr\\w*",
+   "phsychiatr\\w*",
+   "psyciatr\\w*",
+   "pyschiatr\\w*",
+   "psychatr\\w*",
+   "psychitr\\w*"
+  ]
+ },
+ "_about_blocked_topics": "Owner rule 2026-12-07: terms matching these are IRRELEVANT for every client of this vertical (names included), applied after the review pass; the conversion guard still holds converting rows in review. psychologist moved from topics to core_terms the same day (always relevant)."
+}

@@ -1,0 +1,329 @@
+{
+  "_doc": "medical aesthetics / medspa vertical for classifier/review_pass.py. Built for a medspa client 2026-10-01. Synonyms fold into services-JSON FALSE keys; offered_phrases mark treatments the clinic performs (a FALSE-key term that also names one = -MIXED review, never irrelevant).",
+  "sweep_keywords": [
+    "medical spa",
+    "med spa",
+    "aesthetics clinic",
+    "laser clinic"
+  ],
+  "sweep_exclude_types": [
+    "hair_care",
+    "dentist",
+    "gym",
+    "clothing_store",
+    "school",
+    "church",
+    "car_repair",
+    "lodging",
+    "restaurant"
+  ],
+  "fuzzy_core": [
+    "microneedling",
+    "dermaplaning",
+    "microdermabrasion",
+    "aesthetics",
+    "esthetician",
+    "aesthetician",
+    "injectables",
+    "sculptra",
+    "belkyra",
+    "dermal",
+    "botox",
+    "facials"
+  ],
+  "vocab": "for to in on at of the a an and or with near me my by from all any best top good new cheap affordable private local open now today need looking want find book booking appointment appointments consultation consult clinic clinics centre center centers care service services treatment treatments specialist specialists price prices cost costs pricing deal deals package packages day spa spas medspa medspas med medical aesthetic aesthetics esthetic esthetics esthetician aesthetician cosmetic cosmetics beauty skin skincare face facial facials women men mens womens",
+  "nearme": [
+    "near me",
+    "nearby",
+    "near by",
+    "close to me",
+    "autour de moi",
+    "a proximite",
+    "pres de moi",
+    "proche de moi"
+  ],
+  "tourism": [],
+  "purchase": [],
+  "admin": [
+    "jobs?",
+    "hiring",
+    "careers?",
+    "salary",
+    "salaries",
+    "course",
+    "courses",
+    "certification",
+    "training",
+    "school",
+    "diploma"
+  ],
+  "portal": [
+    "yelp",
+    "groupon",
+    "facebook",
+    "instagram",
+    "tiktok",
+    "youtube",
+    "reddit",
+    "wikipedia",
+    "kijiji",
+    "marketplace"
+  ],
+  "url_tokens": [
+    "www",
+    "com",
+    "ca",
+    "net",
+    "org"
+  ],
+  "care_named": [],
+  "care": [],
+  "student": [],
+  "rooms": [],
+  "offvert": [],
+  "other_product": [],
+  "not_offered_action": {
+    "_doc": "unlisted FALSE key = irrelevant (owner 2026-09-28). A term that ALSO names an offered treatment is kept in review (-MIXED)."
+  },
+  "res_bad": [
+    "hospital",
+    "school",
+    "university",
+    "college",
+    "church",
+    "restaurant",
+    "hotel",
+    "dental",
+    "dentist",
+    "pharmacy",
+    "lawyer",
+    "insurance",
+    "gym"
+  ],
+  "res_bad_types": [
+    "hospital",
+    "school",
+    "university",
+    "church",
+    "restaurant",
+    "lodging",
+    "dentist",
+    "pharmacy",
+    "lawyer",
+    "insurance_agency",
+    "gym"
+  ],
+  "niche_synonyms": {
+    "_doc": "extra stems folded into a FALSE key's regex (unaccented)",
+    "tattoo_removal": [
+      "laser tattoo",
+      "picosure",
+      "picoway",
+      "remove tattoo",
+      "tattoo",
+      "tattoo fading",
+      "tattoo removal",
+      "tattoo removal places",
+      "tattoos"
+    ],
+    "electrolysis": [
+      "electrolysis",
+      "electrologist",
+      "electrolyse"
+    ],
+    "waxing": [
+      "waxing",
+      "wax",
+      "brazilian wax",
+      "sugaring",
+      "epilation a la cire",
+      "cire"
+    ],
+    "lash_extensions": [
+      "lash extensions",
+      "eyelash extensions",
+      "lash extension",
+      "eyelash extension",
+      "classic lashes",
+      "volume lashes",
+      "extension de cils",
+      "extensions de cils"
+    ],
+    "microblading": [
+      "microblading",
+      "micro blading",
+      "powder brows",
+      "ombre brows",
+      "permanent makeup",
+      "semi permanent makeup",
+      "lip blush",
+      "eyebrow tattoo",
+      "microshading"
+    ],
+    "co2_laser": [
+      "co2 laser",
+      "co2",
+      "fractional laser",
+      "fraxel",
+      "laser resurfacing",
+      "erbium"
+    ],
+    "fat_freezing": [
+      "fat freezing",
+      "coolsculpting",
+      "cool sculpting",
+      "cryolipolysis",
+      "emsculpt",
+      "body sculpting",
+      "body contouring"
+    ],
+    "cellulite_treatment": [
+      "cellulite"
+    ],
+    "massage_therapy": [
+      "massage therapy",
+      "massage therapist",
+      "rmt",
+      "deep tissue",
+      "full body massage",
+      "couples massage",
+      "massotherapie",
+      "massage spa"
+    ],
+    "nail_salon": [
+      "nail salon",
+      "nails",
+      "manicure",
+      "pedicure",
+      "gel nails",
+      "acrylic nails",
+      "nail tech"
+    ],
+    "hair_salon": [
+      "hair salon",
+      "haircut",
+      "hair cut",
+      "hair colour",
+      "hair color",
+      "hairdresser",
+      "barber",
+      "balayage",
+      "blowout"
+    ],
+    "teeth_whitening": [
+      "teeth whitening",
+      "tooth whitening",
+      "blanchiment dentaire",
+      "zoom whitening"
+    ],
+    "dentist": [
+      "dentist",
+      "dentists",
+      "dental",
+      "dentiste",
+      "dentaire"
+    ],
+    "dermatologist": [
+      "dermatologist",
+      "dermatologists",
+      "dermatology",
+      "dermatologie",
+      "dermatologue",
+      "derm doctor"
+    ],
+    "hair_transplant": [
+      "hair transplant",
+      "fue",
+      "hair restoration surgery"
+    ],
+    "sclerotherapy": [
+      "sclerotherapy",
+      "spider vein injection",
+      "varicose vein"
+    ],
+    "tanning": [
+      "spray tan",
+      "tanning salon",
+      "tanning bed",
+      "tanning beds",
+      "airbrush tan",
+      "bronzage"
+    ],
+    "iv_therapy": [
+      "iv therapy",
+      "iv drip",
+      "iv drips",
+      "iv vitamin",
+      "iv hydration",
+      "intravenous"
+    ]
+  },
+  "offered_phrases": [
+    "acne scar",
+    "aesthetic",
+    "aesthetics",
+    "b12",
+    "beauty",
+    "belkyra",
+    "biotin",
+    "botox",
+    "brow",
+    "chemical peel",
+    "day spa",
+    "dermaplaning",
+    "esthetic",
+    "eyebrow",
+    "eyebrows",
+    "facial",
+    "facials",
+    "filler",
+    "fillers",
+    "hair removal",
+    "hyperhidrosis",
+    "injectable",
+    "injectables",
+    "ipl",
+    "kybella",
+    "laser hair",
+    "lash lift",
+    "lash tint",
+    "lesion removal",
+    "lip injection",
+    "med spa",
+    "medical spa",
+    "medspa",
+    "micro needling",
+    "microdermabrasion",
+    "microneedling",
+    "neurotox",
+    "nuceiva",
+    "peel",
+    "photofacial",
+    "prp",
+    "rosacea",
+    "sculptra",
+    "skin booster",
+    "skin care",
+    "skin clinic",
+    "skin tag",
+    "skincare",
+    "sourcil",
+    "sourcils",
+    "spa",
+    "spas",
+    "vitamin injection",
+    "wellness injection",
+    "wellness injections"
+  ],
+  "_doc_offered_phrases": "treatments the clinic performs (live menu 2026-10-01). A FALSE-key term containing one ('botox dermatologist', 'laser hair removal vs electrolysis') = -MIXED review.",
+  "glued_roots": [
+    "glo",
+    "glow",
+    "derm",
+    "aesthetic",
+    "esthetic",
+    "laser",
+    "spa"
+  ],
+  "_doc_glued_roots": "roots glued into a longer non-dictionary token (glowbar, dermaenvy, lasercare) mark a business name -> G3-NAME review"
+}

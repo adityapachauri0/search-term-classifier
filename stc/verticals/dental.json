@@ -1,0 +1,15 @@
+{
+ "_doc": "review-pass config for DENTAL clients. Specialty keys are owned by the engine's TITLE/PROCEDURE/specialist gates (owner rules: specialty title gates, procedure offered by GPs is a service) — the review pass must not hard-kill them.",
+ "not_offered_action": {
+  "_doc": "specialty keys -> review (engine decides); payment/hours/holistic niches -> irrelevant (default)",
+  "orthodontics": "review",
+  "periodontics": "review",
+  "endodontics": "review",
+  "oral_surgery": "review",
+  "pediatric": "review",
+  "prosthodontics": "review"
+ },
+ "_doc_mixed": "no offered_phrases for dental: \"dentist\" is in every term, so payment/hours niches (direct billing, weekend, after hours) must stay kills; specialty keys are review via not_offered_action",
+ "_doc_vocab": "2026-10-08 (client D): generic dental nouns are VOCABULARY, never distinctive. Without this list, R0 treated 'clinic'/'dentis' in the client's generic keywords ('dental clinic', 'dentis') as brand tokens and promoted 1,183 competitor-name rows ('bonnie doon dental clinic', 'bearspaw dental clinic') to RELEVANT. Also lets R6 recognise generic dental phrases. 'smile(s)', 'wellness', 'group' deliberately EXCLUDED (bare-smile name rule; brand-ish words).",
+ "vocab": "accept accepted accepting accepts affordable aligner aligners apnea appointment appointments baby best billing bleaching bonding book booking braces bridge bridges canal canals care cdcp center centers centre centres cheap cheapest check checkup checkups child children childrens cleaner cleaning cleanings clinic clinics close composite cosmetic cost coverage covered crown crowns dental dentis dentist dentiste dentistes dentistry dentists denture dentures direct emergency evening evenings exam exams extraction extractions family filling fillings general gentle good guard guards gum gums hygiene hygienist implant implants infant inlay inlays insurance invisalign jaw kid kids late local low me mouth near nearby new night now office offices onlay onlays open oral paediatric patient patients pediatric plan plans preventive rated restorative retainer retainers root saturday sedation senior seniors sleep snoring sports sunday teen teens teeth tmj today toddler tonight tooth top up urgent veneer veneers weekend weekends whitening wisdom xray xrays"
+}

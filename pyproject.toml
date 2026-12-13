@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "search-term-classifier"
+version = "0.1.0"
+description = "Rule-based classifier that sorts paid-search search terms into RELEVANT / IRRELEVANT / NEEDS REVIEW for local businesses."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = ["requests>=2.28"]
+
+[project.optional-dependencies]
+osm = ["osmium>=3.6"]
+semantic = ["fastembed>=0.3", "numpy"]
+dev = ["pytest"]
+
+[project.scripts]
+stc = "stc.cli:main"
+
+[tool.setuptools]
+packages = ["stc"]
+
+[tool.setuptools.package-data]
+stc = ["*.txt", "*.json", "verticals/*.json"]

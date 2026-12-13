@@ -1,0 +1,21 @@
+{
+  "_note": "Fictional demo client. Every business and person name here is made up.",
+  "client": "Larkspur Dental",
+  "vertical": "dental",
+  "city": "calgary",
+  "province": "alberta",
+  "clinic_lat": 51.0447,
+  "clinic_lng": -114.0719,
+  "radius_km": 8.0,
+  "geo_targeting": {"radius_km": 8.0, "confirmed": true},
+  "brand_regex": "\\blarkspur\\b",
+  "roster_regex": "\\b(okafor|wilma\\s+okafor|brennagh|teodor\\s+brennagh)\\b",
+  "in_area_regex": "\\b(beltline|mission|downtown|kensington|inglewood|bridgeland|hillhurst|sunnyside)\\b",
+  "out_area_regex": "\\b(airdrie|cochrane|okotoks|chestermere|edmonton|red\\s+deer|lethbridge|banff|canmore)\\b",
+  "competitors": [
+    {"name": "Quartzfield Dental", "distance_km": 2.4},
+    {"name": "Ellowen Family Dentistry", "distance_km": 5.1},
+    {"name": "Harrowgate Smiles", "distance_km": 14.8}
+  ],
+  "review_pass": {"enabled": true}
+}

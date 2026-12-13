@@ -1,0 +1,15 @@
+{
+  "client": "Larkspur Dental",
+  "vertical": "dental",
+  "team": ["Dr. Wilma Okafor", "Dr. Teodor Brennagh"],
+  "services_offered": ["general dentistry", "family dentistry", "check-ups", "cleanings", "fillings", "crowns", "bridges",
+                       "dental implants", "invisalign", "teeth whitening", "root canal", "emergency dentistry", "wisdom teeth extraction"],
+  "specialties_offered": {"orthodontics": false, "oral_surgery": false, "periodontics": false, "pediatric": false,
+                          "endodontics": false, "prosthodontics": false},
+  "hours": {"monday": "08:00-18:00", "tuesday": "08:00-18:00", "wednesday": "08:00-18:00", "thursday": "08:00-18:00",
+            "friday": "08:00-17:00", "saturday": "09:00-14:00", "sunday": "closed",
+            "open_saturday": true, "open_sunday": false, "open_evenings": false, "is_24_hour": false},
+  "emergency_policy": {"same_day_appointments": true, "after_hours_line": false, "on_call_dentist": false,
+                       "handles": ["broken tooth", "severe tooth pain", "lost filling", "abscessed tooth"]},
+  "programs_accepted": []
+}

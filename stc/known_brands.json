@@ -1,0 +1,17 @@
+{
+  "_comment": "National/chain/online dental brands applied to EVERY client automatically. pattern = case-insensitive phrase regex (adjacency, not loose tokens). disposition: 'review' = NEEDS REVIEW conquest-candidate (client decides bid vs negative); 'irrelevant' = IRRELEVANT (online-only/defunct/non-servable).",
+  "brands": [
+    {"name": "Affordable Dentures & Implants", "pattern": "\\baffordable\\s+dentures?\\b", "disposition": "review"},
+    {"name": "Aspen Dental", "pattern": "\\baspen\\s+dental\\b", "disposition": "review"},
+    {"name": "Dental Choice", "pattern": "\\bdental\\s+choice\\b", "disposition": "review"},
+    {"name": "Dentalcorp", "pattern": "\\bdentalcorp\\b", "disposition": "review"},
+    {"name": "123Dentist", "pattern": "\\b123\\s*dentist\\b", "disposition": "review"},
+    {"name": "1-800-Dentist", "pattern": "\\b1.?800.?dentist\\b", "disposition": "review"},
+    {"name": "SmileDirectClub", "pattern": "\\bsmile\\s*direct\\s*club\\b|\\bsmiledirect\\b", "disposition": "irrelevant"},
+    {"name": "Byte Aligners", "pattern": "\\bbyte\\s+(aligners?|smile|teeth|dental)\\b", "disposition": "irrelevant"},
+    {"name": "Candid", "pattern": "\\bcandid\\s+(co|aligners?|smile|teeth)\\b", "disposition": "irrelevant"},
+    {"name": "AlignerCo", "pattern": "\\baligner\\s*co\\b", "disposition": "irrelevant"},
+    {"name": "NewSmile", "pattern": "\\bnewsmile\\b", "disposition": "irrelevant"},
+    {"name": "Invisible Aligners (Walmart/online)", "pattern": "\\b(walmart|amazon)\\s+(aligners?|dental|braces)\\b", "disposition": "irrelevant"}
+  ]
+}

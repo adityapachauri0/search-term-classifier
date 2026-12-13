@@ -1,0 +1,7 @@
+{
+  "_doc": "Competitor brand bank for the dental vertical: business names seen in your market that should go to NEEDS REVIEW (bid on them as conquest, or add as negatives). Demo content only; every name here is fictional. Build your own from your accounts' competitor lists.",
+  "vertical": "dental",
+  "brands": [
+    {"name": "Temple Quarry Dental", "tokens": ["temple", "quarry"], "disposition": "review", "sources": ["demo"], "first_seen": "2026-01-01"}
+  ]
+}
