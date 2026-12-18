@@ -97,6 +97,10 @@ Then comes the **review pass**, followed by **pack blocks** and the **conversion
 
 v0.1 has been extracted from a tool used in production on agency accounts, with every piece of client data and history removed. Planned next: a Google Ads Scripts/API connector, an optional LLM second opinion on NEEDS REVIEW rows, more vertical packs, and a contributor guide for writing them.
 
+## Maintainer
+
+Built and maintained by [Click2Leads](https://click2leads.co.uk), a UK lead generation and performance marketing company.
+
 ## License
 
 MIT
